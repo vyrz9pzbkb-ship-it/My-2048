@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover">
+<meta name="theme-color" content="#faf8ef">
+<title>2048</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="app">
+    <header class="header">
+      <h1 class="title">2048</h1>
+      <div class="scores">
+        <div class="score-box">
+          <span class="score-label">Score</span>
+          <span class="score-value" id="score">0</span>
+        </div>
+        <div class="score-box">
+          <span class="score-label">Best</span>
+          <span class="score-value" id="best-score">0</span>
+        </div>
+      </div>
+    </header>
+
+    <div class="info-row">
+      <p class="instructions">Join the tiles to reach <strong>2048</strong>!</p>
+      <button class="new-game-btn" id="new-game-btn" type="button">New Game</button>
+    </div>
+
+    <div class="board-wrap">
+      <div class="grid-container" id="grid-container">
+        <div class="grid-background" id="grid-background"></div>
+        <div class="tile-container" id="tile-container"></div>
+
+        <div class="game-message hidden" id="game-message">
+          <p id="game-message-text"></p>
+          <div class="game-message-buttons">
+            <button class="msg-btn hidden" id="keep-playing-btn" type="button">Keep Playing</button>
+            <button class="msg-btn" id="try-again-btn" type="button">Try Again</button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <p class="footer-note">Use your arrow keys or swipe to move the tiles. When two tiles with the same number touch, they merge into one!</p>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
